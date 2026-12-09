@@ -1,0 +1,22 @@
+# Downloaded UWP packages & dependencies
+packages/*.msix
+packages/*.msixbundle
+packages/*.appx
+packages/*.appxbundle
+packages/*.zip
+packages/dependencies/
+
+# Staged BIOS & Game ROMs
+usb-staging/BIOS/*
+!usb-staging/BIOS/README.txt
+usb-staging/Games/*
+!usb-staging/Games/README.txt
+
+# Logs & OS artifacts
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/

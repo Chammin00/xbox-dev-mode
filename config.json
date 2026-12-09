@@ -1,0 +1,132 @@
+{
+  "xbox": {
+    "ipAddress": "192.168.1.100",
+    "devicePortalPort": 11443,
+    "username": "",
+    "password": "",
+    "ftpPort": 21
+  },
+  "usb": {
+    "driveLetter": "",
+    "folders": [
+      "Games/NES",
+      "Games/SNES",
+      "Games/N64",
+      "Games/GC",
+      "Games/Wii",
+      "Games/PS1",
+      "Games/PS2",
+      "Games/PSP",
+      "Games/Dreamcast",
+      "Games/Xbox360",
+      "Games/GBA",
+      "Games/NDS",
+      "Games/Genesis",
+      "Games/Arcade",
+      "BIOS",
+      "Saves/RetroArch",
+      "Saves/XBSX2",
+      "Saves/Dolphin",
+      "Saves/PPSSPP",
+      "Saves/Flycast",
+      "Saves/DuckStation",
+      "Saves/Xenia",
+      "Config",
+      "Textures",
+      "Packages"
+    ]
+  },
+  "catalogUrl": "https://xbdev.store/",
+  "packages": [
+    {
+      "name": "DurangoFTP",
+      "category": "Utility",
+      "githubRepo": "Dantes-Dungeon/DURANGO-FTP",
+      "assetPattern": "\\.(msixbundle|appxbundle|msix|appx)$",
+      "fallbackUrl": "https://github.com/Dantes-Dungeon/DURANGO-FTP/releases",
+      "recommendedAppType": "App",
+      "notes": "Local network FTP server for wireless file transfers to Xbox Dev Mode."
+    },
+    {
+      "name": "Moonlight-Xbox",
+      "category": "Streaming",
+      "githubRepo": "TheElixZammuto/moonlight-xbox",
+      "assetPattern": "(?i)moonlight.*\\.(msixbundle|appxbundle|msix|appx)$",
+      "fallbackUrl": "https://github.com/TheElixZammuto/moonlight-xbox/releases",
+      "recommendedAppType": "Game",
+      "notes": "Low-latency PC game streaming client (pair with Sunshine on your PC)."
+    },
+    {
+      "name": "XBSX2",
+      "category": "Emulator",
+      "githubRepo": "XboxEmulationHub/XBSX2",
+      "assetPattern": "\\.(msixbundle|appxbundle|msix|appx)$",
+      "fallbackUrl": "https://github.com/XboxEmulationHub/XBSX2/releases",
+      "recommendedAppType": "Game",
+      "notes": "PlayStation 2 emulator for Xbox Dev Mode."
+    },
+    {
+      "name": "Dolphin-UWP",
+      "category": "Emulator",
+      "githubRepo": "SirMangler/dolphin",
+      "assetPattern": "\\.(msixbundle|appxbundle|msix|appx)$",
+      "fallbackUrl": "https://github.com/SirMangler/dolphin/releases",
+      "recommendedAppType": "Game",
+      "notes": "GameCube and Wii emulator. Enable 'Skip IPL' in settings if needed."
+    },
+    {
+      "name": "Flycast",
+      "category": "Emulator",
+      "githubRepo": "flyinghead/flycast",
+      "assetPattern": "(uwp|xbox).*\\.(msixbundle|appxbundle|msix|appx|zip)$",
+      "fallbackUrl": "https://github.com/flyinghead/flycast/releases",
+      "recommendedAppType": "Game",
+      "notes": "Dreamcast, Naomi, and Atomiswave emulator."
+    },
+    {
+      "name": "SafeExit",
+      "category": "Utility",
+      "githubRepo": "",
+      "assetPattern": "",
+      "fallbackUrl": "https://xbdev.store/",
+      "recommendedAppType": "App",
+      "notes": "Reboots back to Retail Mode without risking accidental app deletion."
+    },
+    {
+      "name": "RetroArch",
+      "category": "Emulator",
+      "githubRepo": "",
+      "assetPattern": "",
+      "fallbackUrl": "https://www.retroarch.com/?page=platforms",
+      "recommendedAppType": "Game",
+      "notes": "All-in-one retro emulator (download the Xbox Series / Xbox One UWP build + Visual C++ dependency)."
+    },
+    {
+      "name": "Xenia-Canary",
+      "category": "Emulator",
+      "githubRepo": "",
+      "assetPattern": "",
+      "fallbackUrl": "https://xbdev.store/",
+      "recommendedAppType": "Game",
+      "notes": "Xbox 360 emulator UWP port (get latest UWP build from XB Dev Store)."
+    },
+    {
+      "name": "PPSSPP",
+      "category": "Emulator",
+      "githubRepo": "",
+      "assetPattern": "",
+      "fallbackUrl": "https://xbdev.store/",
+      "recommendedAppType": "Game",
+      "notes": "PlayStation Portable emulator UWP build."
+    },
+    {
+      "name": "DuckStation",
+      "category": "Emulator",
+      "githubRepo": "",
+      "assetPattern": "",
+      "fallbackUrl": "https://xbdev.store/",
+      "recommendedAppType": "Game",
+      "notes": "Dedicated PlayStation 1 emulator UWP build."
+    }
+  ]
+}
